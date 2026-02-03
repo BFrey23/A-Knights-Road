@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor settings
+.vscode/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Save file (optional: keeps player saves out of GitHub)
+save.json
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# PyInstaller output
+build/
+dist/
+release/
+
+# Optional: keep versions out if it's just local snapshots
+versions/
+
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+release/
